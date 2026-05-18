@@ -12,12 +12,6 @@ __pycache__/
 .Python
 
 # Data directories (keep the folders but ignore their contents)
-data/uploads/*
-!data/uploads/.gitkeep
-data/exports/*
-!data/exports/.gitkeep
-fonts/*
-!fonts/.gitkeep
 
 # macOS System Files
 .DS_Store
