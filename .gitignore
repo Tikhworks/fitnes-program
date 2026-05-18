@@ -1,0 +1,37 @@
+# Virtual Environments
+venv/
+env/
+.venv/
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Data directories (keep the folders but ignore their contents)
+data/uploads/*
+!data/uploads/.gitkeep
+data/exports/*
+!data/exports/.gitkeep
+fonts/*
+!fonts/.gitkeep
+
+# macOS System Files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Rendered files
+*.mp4
+*.png
+*.jpg
+*.tcx
